@@ -1,0 +1,12 @@
+swipl
+
+character and (has_race value human)
+character and (has_rpg_class value wizard or has_rpg_class value warlock or has_rpg_class value sorcerer)
+
+character and has_race value human and not {minsc}
+
+character and (loves value wyll)
+
+character and charisma some xsd:integer[> 8]
+
+night_vision_character
